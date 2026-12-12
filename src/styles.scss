@@ -50,7 +50,7 @@ button {
 }
 
 section {
-    scroll-margin-top: 88px;
+    scroll-margin-top: 68px;
 }
 
 /* Shared large-screen container widths */
@@ -81,17 +81,10 @@ section {
     }
 }
 
-/* Tablet */
-@media (max-width: 1024px) {
-    section {
-        scroll-margin-top: 108px;
-    }
-}
-
 /* Mobile */
 @media (max-width: 768px) {
     section {
-        scroll-margin-top: 108px;
+        scroll-margin-top: 100px;
     }
 
     h1,
@@ -101,12 +94,6 @@ section {
     .skills-title,
     .contact-title {
         letter-spacing: -0.04em;
-    }
-}
-
-@media (max-width: 480px) {
-    section {
-        scroll-margin-top: 108px;
     }
 }
 
