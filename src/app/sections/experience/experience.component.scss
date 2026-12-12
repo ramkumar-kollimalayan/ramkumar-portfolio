@@ -1,5 +1,5 @@
 .experience-section {
-    padding: 6rem 2rem;
+    padding: 4.5rem 2rem;
     color: #f5f5f7;
     background:
         radial-gradient(circle at 15% 20%, rgba(10, 132, 255, .10), transparent 25%),
@@ -47,7 +47,7 @@
 
 .timeline-item {
     display: grid;
-    grid-template-columns: 180px 1fr;
+    grid-template-columns: 180px minmax(0, 1fr);
     gap: 2rem;
     position: relative;
 
@@ -55,7 +55,7 @@
         content: "";
         position: absolute;
         left: 184px;
-        top: 1.6rem;
+        top: 1.25rem;
         width: 13px;
         height: 13px;
         background: #0a84ff;
@@ -70,6 +70,7 @@
     font-weight: 600;
     font-size: .95rem;
     padding-top: 1rem;
+    line-height: 1.5;
 }
 
 .timeline-card {
@@ -127,6 +128,64 @@
     &.current-card {
         border-color: rgba(10, 132, 255, .4);
     }
+}
+
+.timeline-earlier {
+    summary {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: .5rem 1rem;
+        cursor: pointer;
+        list-style: none;
+
+        &::-webkit-details-marker { display: none; }
+    }
+
+    &[open] summary { margin-bottom: 1.25rem; }
+}
+
+.earlier-summary-roles {
+    color: #a1a1a6;
+    font-size: .9rem;
+}
+
+.earlier-summary-action {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    margin-left: auto;
+    color: #0a84ff;
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.timeline-earlier[open] .earlier-summary-action i { transform: rotate(180deg); }
+
+.earlier-summary-action i { transition: transform .2s ease; }
+
+.earlier-role + .earlier-role {
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, .08);
+}
+
+.earlier-role-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .4rem 1rem;
+
+    h3 { margin: 0; font-size: 1.15rem; }
+    span { color: #86868b; font-size: .85rem; }
+}
+
+.earlier-role > p {
+    margin: .45rem 0 0;
+    color: #a1a1a6;
+    font-size: .9rem;
+    line-height: 1.6;
 }
 
 .company-name {
@@ -225,7 +284,7 @@
 
 @media (min-width: 1440px) {
     .experience-section {
-        padding-block: 9rem;
+        padding-block: 6rem;
     }
 }
 
@@ -237,7 +296,7 @@
     }
 
     .timeline-item {
-        grid-template-columns: 150px 1fr;
+        grid-template-columns: 150px minmax(0, 1fr);
 
         &::before {
             left: 154px;
@@ -247,7 +306,7 @@
 
 @media (max-width: 768px) {
     .experience-section {
-        padding: 6rem 1.25rem;
+        padding: 4.5rem 1.25rem;
     }
 
     .experience-title {
@@ -268,6 +327,7 @@
 
         &::before {
             left: 2px;
+            top: .3rem;
         }
     }
 

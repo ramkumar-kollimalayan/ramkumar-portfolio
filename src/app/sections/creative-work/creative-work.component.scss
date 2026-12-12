@@ -1,5 +1,5 @@
 .creative-section {
-    padding: 6rem 2rem;
+    padding: 4.5rem 2rem;
     background:
         radial-gradient(circle at 80% 20%, rgba(10, 132, 255, .10), transparent 28%),
         #000;
@@ -36,7 +36,7 @@
 
 .creative-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 1.5rem;
 }
 
@@ -152,7 +152,7 @@
 
 @media (max-width: 1024px) {
     .creative-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .creative-card--featured {
@@ -168,7 +168,7 @@
 
 @media (max-width: 600px) {
     .creative-section {
-        padding: 6rem 1.25rem;
+        padding: 4.5rem 1.25rem;
     }
 
     .creative-grid {
