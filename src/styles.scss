@@ -44,8 +44,13 @@ button {
     -webkit-tap-highlight-color: transparent;
 }
 
+:focus-visible {
+    outline: 2px solid #70b7ff;
+    outline-offset: 4px;
+}
+
 section {
-    scroll-margin-top: 80px;
+    scroll-margin-top: 88px;
 }
 
 /* Shared large-screen container widths */
@@ -79,12 +84,15 @@ section {
 /* Tablet */
 @media (max-width: 1024px) {
     section {
-        scroll-margin-top: 72px;
+        scroll-margin-top: 108px;
     }
 }
 
 /* Mobile */
 @media (max-width: 768px) {
+    section {
+        scroll-margin-top: 108px;
+    }
 
     h1,
     .about-title,
@@ -98,7 +106,7 @@ section {
 
 @media (max-width: 480px) {
     section {
-        scroll-margin-top: 60px;
+        scroll-margin-top: 108px;
     }
 }
 

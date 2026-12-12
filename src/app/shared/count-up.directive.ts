@@ -23,7 +23,11 @@ export class CountUpDirective implements AfterViewInit, OnDestroy {
   ngAfterViewInit(): void {
     this.el.nativeElement.textContent = `0${this.suffix}`;
 
-    if (typeof IntersectionObserver === 'undefined') {
+    const prefersReducedMotion = typeof window !== 'undefined'
+      && typeof window.matchMedia === 'function'
+      && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (typeof IntersectionObserver === 'undefined' || prefersReducedMotion) {
       this.el.nativeElement.textContent = `${this.endValue}${this.suffix}`;
       return;
     }
