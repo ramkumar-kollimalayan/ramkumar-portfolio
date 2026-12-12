@@ -1,6 +1,23 @@
+<a class="skip-link" href="#about">Skip to content</a>
+
+<header class="site-header" [class.is-visible]="showNavigation" [attr.aria-hidden]="!showNavigation">
+    <a class="site-brand" href="#home" aria-label="Ramkumar Kollimalayan, home">RK<span>.</span></a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="header-resume" href="/assets/resume/Ramkumar_K_Full_Stack_Developer.pdf"
+        target="_blank" rel="noopener noreferrer" aria-label="Open resume in a new tab">Resume <span aria-hidden="true">↗</span></a>
+</header>
+
 <app-hero></app-hero>
 <app-stats></app-stats>
-<app-about></app-about>
+<app-about #aboutSection></app-about>
 <app-experience></app-experience>
 <app-projects></app-projects>
 <app-skills></app-skills>

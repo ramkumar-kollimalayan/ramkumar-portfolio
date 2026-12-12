@@ -15,13 +15,13 @@
             <h1>Ramkumar<span>Kollimalayan</span></h1>
             <div class="hero-meta">
                 <div class="social-icons">
-                    <a href="https://github.com/ramkumar-kollimalayan" target="_blank" rel="noopener" (click)="trackEvent('github_click', 'contact')">
+                    <a href="https://github.com/ramkumar-kollimalayan" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer" (click)="trackEvent('github_click', 'contact')">
                         <i class="bi bi-github"></i>
                     </a>
-                    <a href="https://www.linkedin.com/in/ramkumar-kollimalayan/" target="_blank" rel="noopener" (click)="trackEvent('linkedin_click', 'contact')">
+                    <a href="https://www.linkedin.com/in/ramkumar-kollimalayan/" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer" (click)="trackEvent('linkedin_click', 'contact')">
                         <i class="bi bi-linkedin"></i>
                     </a>
-                    <a href="mailto:ramkumar.kollimalayan@outlook.com" (click)="trackEvent('email_click', 'contact')">
+                    <a href="mailto:ramkumar.kollimalayan@outlook.com" aria-label="Email Ramkumar" (click)="trackEvent('email_click', 'contact')">
                         <i class="bi bi-envelope"></i>
                     </a>
                 </div>
@@ -34,13 +34,14 @@
             <div class="tech-stack">Angular • ASP.NET Core • SQL Server • Azure AD</div>
             <div class="hero-actions">
                 <a href="#projects" class="btn btn-primary-custom">View Projects</a>
+                <a href="mailto:ramkumar.kollimalayan@outlook.com" class="btn btn-outline-custom" (click)="trackEvent('email_click', 'contact')">Get in touch</a>
                 <a href="/assets/resume/Ramkumar_K_Full_Stack_Developer.pdf" target="_blank" rel="noopener" (click)="trackEvent('resume_download', 'resume')"
                     class="btn btn-outline-custom">View Resume</a>
             </div>
         </div>
 
         <div class="hero-image-wrap">
-            <img src="/assets/images/ramkumar_kollimalayan.webp" alt="Ramkumar Kollimalayan" class="profile-image"
+            <img src="/assets/images/ramkumar_kollimalayan.webp" alt="Ramkumar Kollimalayan" class="profile-image" fetchpriority="high"
                 draggable="false" (dragstart)="$event.preventDefault()" (contextmenu)="$event.preventDefault()">
         </div>
 
