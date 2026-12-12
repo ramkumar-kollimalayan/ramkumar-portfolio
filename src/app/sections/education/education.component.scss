@@ -59,6 +59,23 @@
     font-size: .9rem;
 }
 
+.education-link {
+    color: #0a84ff;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+        color: #4da3ff;
+        text-decoration: underline;
+        text-underline-offset: .2em;
+    }
+
+    span {
+        color: inherit;
+        font-size: .8em;
+    }
+}
+
 .education-details {
     display: flex;
     flex-wrap: wrap;
