@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, ElementRef, HostListener, ViewChild } from '@angular/core';
+import { ChangeDetectionStrategy, Component, ElementRef, ViewChild } from '@angular/core';
 import { AnalyticsService } from '../../services/analytics.service';
 
 interface Star {
@@ -28,7 +28,6 @@ export class HeroComponent {
     duration: Math.random() * 3 + 3
   }));
 
-  @HostListener('document:mousemove', ['$event'])
   onMouseMove(event: MouseEvent): void {
     const glow = this.cursorGlow?.nativeElement;
 

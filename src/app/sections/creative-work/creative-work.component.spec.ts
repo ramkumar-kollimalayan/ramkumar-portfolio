@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { creative-workComponent } from './creative-work.component';
+import { CreativeWorkComponent } from './creative-work.component';
 
-describe('creative-workComponent', () => {
-  let component: creative-workComponent;
-  let fixture: ComponentFixture<creative-workComponent>;
+describe('CreativeWorkComponent', () => {
+  let component: CreativeWorkComponent;
+  let fixture: ComponentFixture<CreativeWorkComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [creative-workComponent]
+      imports: [CreativeWorkComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(creative-workComponent);
+    fixture = TestBed.createComponent(CreativeWorkComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

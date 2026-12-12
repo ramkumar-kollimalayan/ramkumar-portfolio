@@ -23,6 +23,11 @@ export class CountUpDirective implements AfterViewInit, OnDestroy {
   ngAfterViewInit(): void {
     this.el.nativeElement.textContent = `0${this.suffix}`;
 
+    if (typeof IntersectionObserver === 'undefined') {
+      this.el.nativeElement.textContent = `${this.endValue}${this.suffix}`;
+      return;
+    }
+
     this.observer = new IntersectionObserver(
       entries => {
         if (entries[0].isIntersecting && !this.hasAnimated) {
