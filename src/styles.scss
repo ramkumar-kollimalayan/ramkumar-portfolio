@@ -19,6 +19,7 @@
 html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 body {
@@ -94,6 +95,12 @@ section {
     .skills-title,
     .contact-title {
         letter-spacing: -0.04em;
+    }
+
+    a,
+    button,
+    summary {
+        touch-action: manipulation;
     }
 }
 
